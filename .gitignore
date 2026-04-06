@@ -1,0 +1,5 @@
+node_modules/
+dist/
+
+# Retell agent export contains API keys — keep local only
+HAIRVENTURE DEMO.json
