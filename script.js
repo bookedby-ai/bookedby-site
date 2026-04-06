@@ -6,9 +6,9 @@ if (yearEl) {
 const heroRotate = document.getElementById("hero-rotate");
 const heroRotateWrap = document.getElementById("hero-rotate-wrap");
 const heroPhrases = [
-  "Premium AI Automation for Booking-Driven Businesses",
-  "Premium AI Automation That Fills Your Calendar 24/7",
-  "Premium AI Automation That Captures Every Opportunity",
+  "For booking-driven businesses",
+  "That fills your calendar 24/7",
+  "That captures every opportunity",
 ];
 let heroIndex = 0;
 
